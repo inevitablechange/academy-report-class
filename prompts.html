@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프롬프트 모음 · 학부모 알림 사이트 만들기</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  body{padding:60px 10vw;max-width:1100px;margin:0 auto}
+  h1{font-size:40px;margin-bottom:8px}
+  h2{font-size:26px;margin-top:48px;border-bottom:1px solid rgba(0,0,0,.12);padding-bottom:10px}
+  .item{margin:28px 0}
+  .item h3{font-size:18px;margin:0 0 8px}
+</style>
+</head>
+<body>
+<h1>프롬프트 모음</h1>
+<p class="sub">학부모 알림 사이트 만들기</p>
+
+<h2>시작</h2>
+<div class="item"><h3>Claude 지침용</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>나는 강동구에서 영어학원을 운영하는 원장이야. 코딩은 처음이야.
+쉬운 말로, 내가 해야 할 일은 순서대로 짧게 알려줘.</pre></div></div>
+
+<h2>① 기획</h2>
+<div class="item"><h3>1-1 기획하기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>단어시험 점수와 숙제 여부를 입력해 학부모님께 카톡으로 보내는 사이트를 만들 거야.
+바로 만들지 말고 필요한 걸 하나씩 물어봐줘. 다 모이면 기획.md로 저장해줘.</pre></div></div>
+<div class="item"><h3>1-2 안내 문구 고르기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>기획.md 기준으로 학부모 안내 문구 예시를 말투 3가지로 보여줘.
+내가 고른 걸 문구.txt로 저장해줘.</pre></div></div>
+
+<h2>② 입력 화면</h2>
+<div class="item"><h3>2-1 입력 화면 만들기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>기획.md대로 입력 화면을 index.html로 만들어줘. 폰에서도 쓰기 편하게,
+숙제는 기본 '완료'로 해줘. 지금은 이 브라우저에만 저장해도 돼.</pre></div></div>
+<div class="item"><h3>2-2 고쳐 달라고 하기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>(캡처 첨부) 이 화면에서 [어디]를 [어떻게] 바꿔줘.
+다른 부분은 그대로 둬.</pre></div></div>
+
+<h2>③ 카톡 보내기</h2>
+<div class="item"><h3>3-1 보내기 버튼</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>입력이 끝나면 학생마다 문구.txt 양식으로 안내 문구를 만들고 [보내기]와 [복사] 버튼을 붙여줘.
+[보내기]는 폰의 공유 창이 열리게 해줘.</pre></div></div>
+
+<h2>④ 기록 저장소</h2>
+<div class="item"><h3>4-2 표 만들기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>이 화면의 기록을 Supabase에 저장하려고 해. 표를 만드는 SQL을 만들기.sql로 써줘.
+로그인한 사람만 읽고 쓸 수 있게 보안 규칙(RLS)도 꼭 넣어줘.</pre></div></div>
+<div class="item"><h3>4-4 저장소 연결</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>Supabase 주소는 [Project URL], 키는 [publishable 키]야. 로그인 화면을 붙이고
+기록을 Supabase에 저장하게 바꿔줘. 비밀번호는 코드에 넣지 마.</pre></div></div>
+
+<h2>마무리</h2>
+<div class="item"><h3>사용법 정리</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>오늘 만든 사이트의 사용법과 고치는 순서를 원장님용 한 장 설명서로 사용법.md에 정리해줘.</pre></div></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
