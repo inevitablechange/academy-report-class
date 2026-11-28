@@ -41,7 +41,7 @@
 <div class="frame"><section class="slide" data-p="" data-section="시작" data-title="오늘 순서">
   <p class="path">오늘 순서</p>
   <h1>오늘은 이 순서로 끝까지 가요</h1>
-  <table class="t mt" style="font-size:30px">
+  <table class="t mt" style="font-size:26px">
     <thead><tr><th>순서</th><th>내용</th><th>끝나면</th></tr></thead>
     <tbody>
       <tr><td>시작</td><td>세팅과 Claude 기초</td><td>Claude와 대화하는 법</td></tr>
@@ -54,7 +54,6 @@
       <tr><td>마무리</td><td>실제 반으로 연습, 혼자 고치는 법</td><td>혼자 쓰고 고치기</td></tr>
     </tbody>
   </table>
-  <p class="mt sub">시간에 쫓기지 않고, 한 단계씩 확인하면서 끝까지 가요.</p>
 <div class="foot"><span>AI with Paul</span><span>3</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="시작" data-title="세팅 체크">
@@ -324,14 +323,14 @@
   <h1>솔라피 키는 Supabase 비밀 보관함에만 넣어요</h1>
   <ol class="steps mt">
     <li>솔라피 오른쪽 위 프로필 → <b>API Key 관리</b> → <b>신규 API Key 생성</b>.</li>
-    <li>Supabase <b>Edge Functions</b> → <b>Secrets</b>에 아래 다섯 개를 이름과 값으로 넣고 <b>Save</b>.</li>
+    <li>Supabase <b>Edge Functions</b> → <b>Secrets</b>에 아래 값들을 이름과 값으로 넣고 <b>Save</b>.</li>
   </ol>
   <table class="t mt" style="font-size:26px">
     <tbody>
       <tr><td><code>SOLAPI_API_KEY</code></td><td>솔라피 API Key</td></tr>
       <tr><td><code>SOLAPI_API_SECRET</code></td><td>솔라피 API Secret</td></tr>
       <tr><td><code>SOLAPI_PFID</code></td><td>6-2의 PFID</td></tr>
-      <tr><td><code>SOLAPI_TEMPLATE_ID</code></td><td>승인 뒤에 넣어요. 지금은 비워 둬요</td></tr>
+      <tr><td><code>SOLAPI_TEMPLATE_ID</code></td><td>지금은 넣지 않아요. 템플릿 승인 뒤에 추가해요</td></tr>
       <tr><td><code>SENDER_NUMBER</code></td><td>6-1의 발신번호(하이픈 없이)</td></tr>
     </tbody>
   </table>
@@ -364,7 +363,7 @@
   <ul class="checks compact mt" data-id="cp-send">
     <li><span class="box">✓</span><div><b>연습 학생으로 테스트</b><span>학부모 번호를 원장님 번호로 넣은 연습 학생을 만들고 [전체 보내기].</span></div></li>
     <li><span class="box">✓</span><div><b>지금은 문자로 와요</b><span>템플릿 승인 전이라 같은 내용이 문자로 와요. 솔라피 발송 내역에도 보여요.</span></div></li>
-    <li><span class="box">✓</span><div><b>승인되면 알림톡으로</b><span>승인 문자가 오면 템플릿 ID를 <code>SOLAPI_TEMPLATE_ID</code>에 넣기만 하면 돼요. 코드는 안 고쳐요.</span></div></li>
+    <li><span class="box">✓</span><div><b>승인되면 알림톡으로</b><span>승인 문자가 오면 Secrets에 <code>SOLAPI_TEMPLATE_ID</code>로 템플릿 ID를 추가하기만 하면 돼요. 코드는 안 고쳐요.</span></div></li>
   </ul>
 <div class="foot"><span>AI with Paul</span><span>31</span></div></section></div>
 
