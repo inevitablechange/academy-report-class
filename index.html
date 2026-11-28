@@ -30,38 +30,42 @@
     <div class="arrow">›</div>
     <div class="node"><b>② 문구 자동 작성</b>학생마다 학부모님께 보낼 안내가 만들어져요</div>
     <div class="arrow">›</div>
-    <div class="node"><b>③ 카톡 보내기</b>폰에서 [보내기] → 학부모님 채팅방 → 전송</div>
+    <div class="node"><b>③ 알림톡 자동 발송</b>[전체 보내기] 한 번이면 반 전체 학부모님 카톡으로</div>
   </div>
   <div class="cols c2 mt-l">
-    <div class="card tint p1"><h3 class="ac">어디서든 같은 기록</h3><p class="small">학원 PC에서 입력하고 폰에서 보내도 돼요. 로그인한 원장님만 볼 수 있어요.</p></div>
+    <div class="card tint p1"><h3 class="ac">어디서든 같은 기록</h3><p class="small">학원 PC에서 입력하고 폰에서 보내도 돼요. 로그인한 원장님만 볼 수 있어요. 학부모님은 학원 채널 이름으로 받아요.</p></div>
     <div class="card"><h3>수업 뒤에도 혼자</h3><p class="small">바꾸고 싶은 곳은 Claude에게 말로 고쳐 달라고 하면 돼요. 그 방법까지 오늘 익혀요.</p></div>
   </div>
 <div class="foot"><span>AI with Paul</span><span>2</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="시작" data-title="오늘 순서">
   <p class="path">오늘 순서</p>
-  <h1>세 시간을 이렇게 나눠 써요</h1>
+  <h1>오늘은 이 순서로 끝까지 가요</h1>
   <table class="t mt" style="font-size:30px">
-    <thead><tr><th>순서</th><th>내용</th><th>시간</th></tr></thead>
+    <thead><tr><th>순서</th><th>내용</th><th>끝나면</th></tr></thead>
     <tbody>
-      <tr><td>시작</td><td>세팅과 Claude 기초</td><td>25분</td></tr>
-      <tr><td>①</td><td>기획: 우리 학원에 맞게 정하기</td><td>15분</td></tr>
-      <tr><td>②</td><td>입력 화면 만들기</td><td>35분</td></tr>
-      <tr><td>③</td><td>카톡 보내기 버튼</td><td>20분</td></tr>
-      <tr><td>④</td><td>기록 저장소 연결과 로그인 (Supabase)</td><td>35분</td></tr>
-      <tr><td>⑤</td><td>인터넷에 올리기 (Cloudflare)</td><td>20분</td></tr>
-      <tr><td>마무리</td><td>실제 반으로 연습, 혼자 고치는 법</td><td>30분</td></tr>
+      <tr><td>시작</td><td>세팅과 Claude 기초</td><td>Claude와 대화하는 법</td></tr>
+      <tr><td>①</td><td>기획: 우리 학원에 맞게 정하기</td><td>설계와 안내 문구</td></tr>
+      <tr><td>②</td><td>입력 화면 만들기</td><td>점수·숙제 입력</td></tr>
+      <tr><td>③</td><td>한 명씩 보내기 버튼</td><td>폰에서 바로 카톡</td></tr>
+      <tr><td>④</td><td>기록 저장소와 로그인 (Supabase)</td><td>폰·PC 같은 기록</td></tr>
+      <tr><td>⑤</td><td>인터넷에 올리기 (Cloudflare)</td><td>내 사이트 주소</td></tr>
+      <tr><td>⑥</td><td>알림톡 자동 발송 (솔라피)</td><td>[전체 보내기] 한 번</td></tr>
+      <tr><td>마무리</td><td>실제 반으로 연습, 혼자 고치는 법</td><td>혼자 쓰고 고치기</td></tr>
     </tbody>
   </table>
+  <p class="mt sub">시간에 쫓기지 않고, 한 단계씩 확인하면서 끝까지 가요.</p>
 <div class="foot"><span>AI with Paul</span><span>3</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="시작" data-title="세팅 체크">
   <p class="path">세팅</p>
-  <h1>시작 전에 세 가지만 같이 세팅해요</h1>
+  <h1>시작 전에 다섯 가지를 확인해요</h1>
   <ul class="checks compact mt" data-id="prep">
     <li><span class="box">✓</span><div><b>Claude Pro 구독 + 데스크톱 앱</b><span><a href="https://claude.ai/download" target="_blank" rel="noopener"><code>claude.ai/download</code></a> 에서 앱을 받고 로그인해요. 오늘 쓰는 Code 탭은 Pro부터 돼요.</span></div></li>
     <li><span class="box">✓</span><div><b>크롬 설치</b><span>만든 화면을 열어 볼 때 써요. <a href="https://www.google.com/chrome/" target="_blank" rel="noopener"><code>google.com/chrome</code></a></span></div></li>
-    <li><span class="box">✓</span><div><b>자주 쓰는 이메일 하나</b><span>Supabase와 Cloudflare 가입에 써요. 구글 계정이 있으면 그걸로 가입하면 편해요.</span></div></li>
+    <li><span class="box">✓</span><div><b>자주 쓰는 이메일 하나</b><span>Supabase·Cloudflare·솔라피 가입에 써요.</span></div></li>
+    <li><span class="box">✓</span><div><b>학원 카카오톡 채널</b><span>채널 관리자 로그인과 <b>비즈니스 인증</b> 여부를 확인해요. 알림톡은 인증된 채널만 보낼 수 있어요.</span></div></li>
+    <li><span class="box">✓</span><div><b>사업자등록증, 원장님 휴대폰</b><span>솔라피 사업자 가입과 발신번호 본인 인증에 써요.</span></div></li>
   </ul>
 <div class="foot"><span>AI with Paul</span><span>4</span></div></section></div>
 
@@ -123,8 +127,8 @@
 <div class="frame"><section class="slide" data-p="2" data-section="② 입력 화면" data-title="2-1 입력 화면 만들기">
   <p class="path">② 입력 화면 · 2-1 · 프롬프트</p>
   <h1>기획대로 입력 화면을 만들어요</h1>
-  <div class="prompt sm mt"><div class="prompt-head"><span>2-1 입력 화면 만들기</span><button class="copy" type="button" aria-label="2-1 입력 화면 만들기 프롬프트 복사">복사</button></div><pre>기획.md대로 입력 화면을 index.html로 만들어줘. 폰에서도 쓰기 편하게,
-숙제는 기본 '완료'로 해줘. 지금은 이 브라우저에만 저장해도 돼.</pre></div>
+  <div class="prompt sm mt"><div class="prompt-head"><span>2-1 입력 화면 만들기</span><button class="copy" type="button" aria-label="2-1 입력 화면 만들기 프롬프트 복사">복사</button></div><pre>기획.md대로 입력 화면을 index.html로 만들어줘. 학생마다 학부모 전화번호 칸을 넣고,
+숙제는 기본 '완료'로 해줘. 폰에서도 쓰기 편하게, 지금은 이 브라우저에만 저장해도 돼.</pre></div>
   <p class="prompt-note">기록을 어디서든 보게 하는 건 ④에서 붙여요. 지금은 화면 모양과 쓰기 편한지에만 집중해요.</p>
 <div class="foot"><span>AI with Paul</span><span>10</span></div></section></div>
 
@@ -162,24 +166,24 @@
   </ul>
 <div class="foot"><span>AI with Paul</span><span>13</span></div></section></div>
 
-<div class="frame"><section class="slide" data-p="3" data-section="③ 카톡 보내기" data-title="3-1 보내기 버튼 붙이기">
-  <p class="path">③ 카톡 보내기 · 3-1 · 프롬프트</p>
+<div class="frame"><section class="slide" data-p="3" data-section="③ 한 명씩 보내기" data-title="3-1 보내기 버튼 붙이기">
+  <p class="path">③ 한 명씩 보내기 · 3-1 · 프롬프트</p>
   <h1>학생마다 안내 문구와 보내기 버튼을 붙여요</h1>
   <div class="prompt sm mt"><div class="prompt-head"><span>3-1 보내기 버튼</span><button class="copy" type="button" aria-label="3-1 보내기 버튼 프롬프트 복사">복사</button></div><pre>입력이 끝나면 학생마다 문구.txt 양식으로 안내 문구를 만들고 [보내기]와 [복사] 버튼을 붙여줘.
 [보내기]는 폰의 공유 창이 열리게 해줘.</pre></div>
   <p class="prompt-note">PC에서는 공유 창 대신 [복사]를 써요. 폰에서 확인하는 건 ⑤에서 인터넷에 올린 뒤에 해요.</p>
 <div class="foot"><span>AI with Paul</span><span>14</span></div></section></div>
 
-<div class="frame"><section class="slide" data-p="3" data-section="③ 카톡 보내기" data-title="보내는 순서">
-  <p class="path">③ 카톡 보내기 · 쓰는 법</p>
-  <h1>보내는 건 폰으로 하면 제일 빨라요</h1>
+<div class="frame"><section class="slide" data-p="3" data-section="③ 한 명씩 보내기" data-title="보내는 순서">
+  <p class="path">③ 한 명씩 보내기 · 쓰는 법</p>
+  <h1>한 명에게 따로 보낼 땐 폰으로</h1>
   <div class="cols c2 mt">
     <div class="card tint p1"><h3 class="ac">폰</h3><ol class="steps compact" style="margin:0"><li>[보내기]</li><li>카카오톡 선택</li><li>학부모님 채팅방 선택 → 전송</li></ol><p class="small sub">문구가 이미 채워져 있어서 붙여넣기가 필요 없어요.</p></div>
     <div class="card"><h3>PC</h3><ol class="steps compact" style="margin:0"><li>[복사]</li><li>카톡 PC에서 그 채팅방 열기</li><li>붙여넣기(Ctrl+V) → 전송</li></ol></div>
   </div>
   <ul class="list tight small mt">
     <li>개인 점수는 <b>학부모님 1:1 채팅방</b>으로 보내요. 반 단톡방에 올리면 다른 학부모님도 다 봐요.</li>
-    <li>채팅방 고르기와 전송까지 자동으로 하는 프로그램은 쓰지 않아요. 카톡 운영정책상 계정이 정지될 수 있어요.</li>
+    <li>개인 카톡을 자동으로 보내는 프로그램은 쓰지 않아요. 운영정책상 계정이 정지될 수 있어요. 자동 발송은 ⑥ 알림톡으로 해요.</li>
   </ul>
 <div class="foot"><span>AI with Paul</span><span>15</span></div></section></div>
 
@@ -268,16 +272,112 @@
   <p class="mt-l">폰에서 로그인하고 [보내기]를 눌러 <b>원장님 본인과의 채팅방</b>으로 한 번 보내 봐요.</p>
 <div class="foot"><span>AI with Paul</span><span>23</span></div></section></div>
 
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="알림톡이란">
+  <p class="path">⑥ 알림톡 자동 발송</p>
+  <h1>알림톡은 학원 채널 이름으로 자동 발송되는 카톡이에요</h1>
+  <div class="cols c2 mt">
+    <div class="card"><h3>개인 카톡</h3><p class="small">채팅방을 고르고 전송을 직접 눌러야 해요. 자동으로 보내면 계정이 정지될 수 있어요.</p></div>
+    <div class="card tint p2"><h3 class="ac">알림톡</h3><p class="small">카카오가 허용한 자동 발송이에요. 전화번호만 있으면 채널을 추가하지 않은 학부모님께도 가요.</p></div>
+  </div>
+  <ul class="list tight small mt">
+    <li>보낼 문구는 카카오 심사를 받은 틀만 쓸 수 있어요. 학생 이름·점수 같은 자리만 바뀌어요.</li>
+    <li>보내는 건 솔라피라는 발송 서비스를 통해요. 건당 13원이고, 미리 충전해서 써요.</li>
+  </ul>
+<div class="foot"><span>AI with Paul</span><span>24</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="6-1 솔라피 가입과 발신번호">
+  <p class="path">⑥ 알림톡 · 6-1</p>
+  <h1>솔라피에 가입하고 발신번호를 등록해요</h1>
+  <ol class="steps mt">
+    <li><a href="https://solapi.com" target="_blank" rel="noopener"><code>solapi.com</code></a>에 학원 사업자로 가입하고 실명 인증을 해요.</li>
+    <li><b>발신번호 관리</b> → <b>새 발신번호 등록</b>에 원장님 휴대폰 번호를 넣어요.</li>
+    <li>ARS 인증과 문자 본인 인증을 하면 바로 등록돼요.</li>
+    <li>소액(예: 1만 원)을 충전해 둬요.</li>
+  </ol>
+  <p class="mt sub">학원 유선번호로 보내고 싶으면 통신사 서류를 내야 해서 1~3일 걸려요. 오늘은 휴대폰 번호로 가요.</p>
+<div class="foot"><span>AI with Paul</span><span>25</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="6-2 카카오톡 채널 연결">
+  <p class="path">⑥ 알림톡 · 6-2</p>
+  <h1>학원 카카오톡 채널을 솔라피에 연결해요</h1>
+  <ol class="steps mt">
+    <li>솔라피 <b>카카오</b> 메뉴 → <b>채널 연결</b>을 눌러요.</li>
+    <li>채널 <b>검색용 아이디</b>와 채널 관리자 휴대폰 번호를 넣고 <b>연동하기</b>를 눌러요.</li>
+    <li>연결되면 <b>PFID</b>(KA01PF로 시작)가 생겨요. 6-4에서 써요.</li>
+  </ol>
+  <p class="mt sub">비즈니스 인증이 안 된 채널은 연결이 안 돼요. 인증 신청은 카카오 비즈니스 관리자센터에서 하고, 영업일 3~7일쯤 걸려요.</p>
+<div class="foot"><span>AI with Paul</span><span>26</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="6-3 안내 문구 심사 신청">
+  <p class="path">⑥ 알림톡 · 6-3 · 프롬프트</p>
+  <h1>안내 문구를 알림톡 틀로 바꿔 심사를 신청해요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>6-3 알림톡 문구 만들기</span><button class="copy" type="button" aria-label="6-3 알림톡 문구 만들기 프롬프트 복사">복사</button></div><pre>문구.txt를 알림톡 템플릿으로 바꿔줘. 학생명·날짜·점수·숙제는 #{변수}로 두고,
+광고 없이 정보만 담아줘. 알림톡문구.txt로 저장해줘.</pre></div>
+  <ol class="steps compact mt">
+    <li>솔라피 <b>카카오</b> → <b>템플릿 관리</b> → <b>신규 템플릿 등록</b>에 붙여 넣고 검수를 요청해요.</li>
+    <li>심사는 영업일 2일 안에 끝나요. <b>승인 전에는 같은 내용이 문자로 가게</b> 만들어 둘 거예요.</li>
+  </ol>
+<div class="foot"><span>AI with Paul</span><span>27</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="6-4 키를 안전하게 보관하기">
+  <p class="path">⑥ 알림톡 · 6-4</p>
+  <h1>솔라피 키는 Supabase 비밀 보관함에만 넣어요</h1>
+  <ol class="steps mt">
+    <li>솔라피 오른쪽 위 프로필 → <b>API Key 관리</b> → <b>신규 API Key 생성</b>.</li>
+    <li>Supabase <b>Edge Functions</b> → <b>Secrets</b>에 아래 다섯 개를 이름과 값으로 넣고 <b>Save</b>.</li>
+  </ol>
+  <table class="t mt" style="font-size:26px">
+    <tbody>
+      <tr><td><code>SOLAPI_API_KEY</code></td><td>솔라피 API Key</td></tr>
+      <tr><td><code>SOLAPI_API_SECRET</code></td><td>솔라피 API Secret</td></tr>
+      <tr><td><code>SOLAPI_PFID</code></td><td>6-2의 PFID</td></tr>
+      <tr><td><code>SOLAPI_TEMPLATE_ID</code></td><td>승인 뒤에 넣어요. 지금은 비워 둬요</td></tr>
+      <tr><td><code>SENDER_NUMBER</code></td><td>6-1의 발신번호(하이픈 없이)</td></tr>
+    </tbody>
+  </table>
+  <p class="mt sub"><mark>이 값들은 Claude 채팅이나 화면 코드에 붙여 넣지 않아요.</mark> 누가 보면 원장님 돈으로 문자를 보낼 수 있어요.</p>
+<div class="foot"><span>AI with Paul</span><span>28</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="6-5 보내기 기능 만들기">
+  <p class="path">⑥ 알림톡 · 6-5 · 프롬프트</p>
+  <h1>실제로 보내는 기능은 Supabase 안에 둬요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>6-5 보내기 기능 만들기</span><button class="copy" type="button" aria-label="6-5 보내기 기능 만들기 프롬프트 복사">복사</button></div><pre>Supabase Edge Function send-alimtalk 코드를 써줘. 로그인한 사람만 부를 수 있게 하고,
+솔라피 알림톡으로 보내되 템플릿 ID가 비었거나 실패하면 문자로 보내줘. 키는 Secrets에서 읽어줘.</pre></div>
+  <ol class="steps compact mt">
+    <li>Supabase <b>Edge Functions</b> → <b>Deploy a new function</b> → <b>Via Editor</b>.</li>
+    <li>이름을 <code>send-alimtalk</code>로 하고, Claude가 쓴 코드를 붙여 넣은 뒤 <b>Deploy function</b>.</li>
+  </ol>
+  <p class="prompt-note">화면이 아니라 Supabase 안에서 돌아가서 키가 밖으로 드러나지 않아요.</p>
+<div class="foot"><span>AI with Paul</span><span>29</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="6-6 전체 보내기 버튼">
+  <p class="path">⑥ 알림톡 · 6-6 · 프롬프트</p>
+  <h1>[전체 보내기] 버튼을 붙여요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>6-6 전체 보내기 버튼</span><button class="copy" type="button" aria-label="6-6 전체 보내기 버튼 프롬프트 복사">복사</button></div><pre>오늘 입력한 반을 send-alimtalk로 보내는 [전체 보내기] 버튼을 만들어줘.
+누르기 전에 받을 사람과 내용을 보여주고 한 번 더 확인받아줘. 보낸 결과도 표시해줘.</pre></div>
+  <p class="prompt-note">다 되면 ⑤처럼 Cloudflare에 폴더를 다시 끌어다 놓아요(<b>Create new deployment</b>).</p>
+<div class="foot"><span>AI with Paul</span><span>30</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="6" data-section="⑥ 알림톡 자동 발송" data-title="체크포인트 자동 발송">
+  <p class="path">⑥ 알림톡 · 체크포인트</p>
+  <h1>원장님 번호로 먼저 보내 봐요</h1>
+  <ul class="checks compact mt" data-id="cp-send">
+    <li><span class="box">✓</span><div><b>연습 학생으로 테스트</b><span>학부모 번호를 원장님 번호로 넣은 연습 학생을 만들고 [전체 보내기].</span></div></li>
+    <li><span class="box">✓</span><div><b>지금은 문자로 와요</b><span>템플릿 승인 전이라 같은 내용이 문자로 와요. 솔라피 발송 내역에도 보여요.</span></div></li>
+    <li><span class="box">✓</span><div><b>승인되면 알림톡으로</b><span>승인 문자가 오면 템플릿 ID를 <code>SOLAPI_TEMPLATE_ID</code>에 넣기만 하면 돼요. 코드는 안 고쳐요.</span></div></li>
+  </ul>
+<div class="foot"><span>AI with Paul</span><span>31</span></div></section></div>
+
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="실제 반으로 연습">
   <p class="path">마무리 · 연습</p>
   <h1>실제 반 하나로 처음부터 끝까지 해 봐요</h1>
   <ol class="steps mt">
     <li>PC에서 실제 반 하나의 학생을 넣고 오늘 점수와 숙제를 입력해요.</li>
     <li>폰에서 같은 기록이 보이는지 확인해요.</li>
-    <li>학부모님 한 분께 실제로 보내 보거나, 본인 채팅방으로 보내 봐요.</li>
+    <li>[전체 보내기]로 보내 보고, 학부모님 한 분께는 폰 [보내기]로도 보내 봐요.</li>
   </ol>
   <p class="mt sub">써 보면서 불편한 곳은 바로 2-2처럼 고쳐 달라고 해요.</p>
-<div class="foot"><span>AI with Paul</span><span>24</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>32</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="혼자 고치는 법">
   <p class="path">마무리 · 수업 뒤에</p>
@@ -290,17 +390,20 @@
     <div class="node"><b>③ 다시 올리기</b>Cloudflare 프로젝트 → <b>Create new deployment</b> → 폴더 끌어다 놓기</div>
   </div>
   <p class="mt-l sub">기록은 저장소에 있어서 화면을 다시 올려도 지워지지 않아요.</p>
-<div class="foot"><span>AI with Paul</span><span>25</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>33</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="사용법 정리와 알아둘 것">
   <p class="path">마무리 · 프롬프트</p>
   <h1>오늘 만든 걸 한 장 설명서로 남겨요</h1>
-  <div class="prompt sm mt"><div class="prompt-head"><span>사용법 정리</span><button class="copy" type="button" aria-label="사용법 정리 프롬프트 복사">복사</button></div><pre>오늘 만든 사이트의 사용법과 고치는 순서를 원장님용 한 장 설명서로 사용법.md에 정리해줘.</pre></div>
+  <div class="prompt sm mt"><div class="prompt-head"><span>사용법 정리</span><button class="copy" type="button" aria-label="사용법 정리 프롬프트 복사">복사</button></div><pre>오늘 만든 사이트의 사용법, 고치는 순서, 알림톡 문구 바꾸는 법을
+원장님용 한 장 설명서로 사용법.md에 정리해줘.</pre></div>
   <ul class="list tight small mt">
     <li><b>일주일 넘게 안 쓰면</b> 무료 Supabase가 잠시 멈춰요. 방학 뒤 안 열리면 Supabase에 들어가 <b>Restore</b>를 누르면 돼요.</li>
-    <li>로그인 비밀번호와 Supabase·Cloudflare 계정은 원장님만 알고 있어요.</li>
+    <li>솔라피 잔액이 떨어지면 발송이 멈춰요. 가끔 잔액을 확인해요.</li>
+    <li>알림톡 문구를 바꾸려면 새 템플릿으로 다시 심사를 받아요.</li>
+    <li>로그인 비밀번호와 Supabase·Cloudflare·솔라피 계정은 원장님만 알고 있어요.</li>
   </ul>
-<div class="foot"><span>AI with Paul</span><span>26</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>34</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="질문과 마무리">
   <p class="path">Q&amp;A</p>
@@ -310,10 +413,10 @@
     <div class="card"><h3>프롬프트 다시 가져가기</h3><p class="small">이 주소 뒤에 <code>/prompts</code>를 붙이면 프롬프트 모음이 열려요.</p></div>
     <div class="card"><h3>슬라이드 다시 보기</h3><p class="small">같은 주소에서 S 키를 누르면 스크롤로 훑어볼 수 있어요.</p></div>
   </div>
-<div class="foot"><span>AI with Paul</span><span>27</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>35</span></div></section></div>
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="친구 추가와 후기">
   <p class="path">마무리</p><h1 style="margin-top:10px">오늘 수고 많으셨어요</h1><p class="lead">휴대폰 카메라로 찍어 주세요. 마지막으로 두 가지만 부탁드려요.</p><div style="display:flex;gap:48px;justify-content:center;margin-top:36px"><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m2 0h1m4 0h1m1 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m2 0h4m2 0h2m1 0h1m3 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m3 0h1m2 0h4m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m5 0h1m5 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h3m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h3m1 0h2m4 0h1m3 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m5 0h1m3 0h2m2 0h1m-25 1h1m1 0h5m3 0h4m3 0h1m2 0h1m1 0h1m3 0h5m-30 1h2m2 0h1m1 0h2m3 0h2m2 0h2m1 0h2m2 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m2 0h2m1 0h4m1 0h1m3 0h2m2 0h2m1 0h1m1 0h2m-30 1h1m2 0h1m4 0h4m2 0h3m2 0h6m1 0h4m-32 1h1m1 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h3m2 0h1m-33 1h3m2 0h1m1 0h1m3 0h1m1 0h1m1 0h1m2 0h4m1 0h1m2 0h1m2 0h1m1 0h2m-32 1h3m1 0h2m1 0h1m1 0h2m3 0h2m4 0h1m3 0h3m3 0h1m-31 1h3m1 0h1m3 0h3m3 0h1m3 0h8m2 0h2m-30 1h1m2 0h5m1 0h2m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m3 0h1m-33 1h5m2 0h1m2 0h1m3 0h1m3 0h4m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m1 0h3m1 0h1m1 0h3m1 0h1m3 0h1m2 0h4m1 0h2m-32 1h4m3 0h2m2 0h1m1 0h2m1 0h1m3 0h2m2 0h7m-29 1h1m2 0h2m1 0h5m5 0h1m3 0h1m1 0h2m2 0h2m1 0h2m-33 1h3m1 0h2m3 0h2m1 0h1m2 0h3m1 0h2m1 0h2m2 0h1m5 0h1m-33 1h1m4 0h2m1 0h5m7 0h2m6 0h2m1 0h1m-32 1h1m2 0h3m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h3m1 0h3m1 0h3m-31 1h1m3 0h4m2 0h2m2 0h1m2 0h2m1 0h1m1 0h1m1 0h6m1 0h1m-24 1h2m2 0h1m1 0h1m1 0h7m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h1m2 0h1m2 0h3m2 0h1m2 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m1 0h1m3 0h1m2 0h2m2 0h1m1 0h2m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h4m3 0h2m2 0h1m2 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m1 0h5m2 0h2m2 0h1m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h6m2 0h1m1 0h2m2 0h2m1 0h1m-30 1h1m5 0h1m2 0h1m2 0h1m2 0h1m2 0h1m2 0h2m3 0h1m1 0h1m1 0h1m-31 1h7m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m2 0h6m3 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">카톡 채널 친구 추가</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">수업 뒤 질문, 다음 수업 소식을 여기로 보내 드려요</p></div><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m3 0h2m1 0h1m2 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m1 0h1m1 0h9m1 0h5m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h5m1 0h1m1 0h2m3 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h1m3 0h1m1 0h3m1 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m5 0h3m1 0h1m2 0h3m2 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h2m2 0h5m1 0h1m-20 1h3m1 0h2m6 0h1m1 0h4m1 0h2m2 0h1m5 0h2m-32 1h1m1 0h1m1 0h1m3 0h1m4 0h1m2 0h1m2 0h3m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m1 0h2m2 0h1m1 0h5m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m-32 1h1m1 0h2m3 0h2m1 0h2m2 0h2m1 0h2m2 0h2m2 0h2m1 0h1m1 0h2m-32 1h1m1 0h6m5 0h1m3 0h2m2 0h1m2 0h1m1 0h3m1 0h2m-33 1h2m2 0h1m5 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m1 0h1m-31 1h3m1 0h2m1 0h4m2 0h2m2 0h2m2 0h1m1 0h1m1 0h1m2 0h2m-30 1h2m2 0h1m1 0h1m5 0h5m1 0h9m1 0h2m-30 1h4m1 0h2m1 0h2m2 0h3m1 0h2m1 0h3m1 0h3m1 0h3m-29 1h1m1 0h1m3 0h2m3 0h1m1 0h3m2 0h7m1 0h2m1 0h2m-31 1h2m1 0h3m5 0h4m1 0h1m3 0h1m2 0h4m1 0h1m-28 1h2m3 0h3m1 0h6m4 0h2m2 0h1m1 0h1m3 0h1m-32 1h2m2 0h2m3 0h4m2 0h7m4 0h1m1 0h2m1 0h1m-33 1h1m3 0h2m4 0h2m2 0h3m2 0h2m2 0h1m2 0h1m2 0h1m2 0h1m-29 1h4m1 0h1m1 0h1m3 0h2m6 0h1m2 0h3m1 0h3m-32 1h5m1 0h3m3 0h1m1 0h2m1 0h3m2 0h2m1 0h1m4 0h2m-33 1h1m5 0h2m1 0h3m1 0h2m5 0h1m1 0h7m2 0h2m-25 1h1m2 0h2m1 0h2m2 0h2m1 0h4m3 0h2m-30 1h7m2 0h1m1 0h2m1 0h1m4 0h3m1 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m4 0h4m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h3m2 0h2m2 0h11m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m6 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m4 0h2m2 0h2m-28 1h1m5 0h1m1 0h4m1 0h4m2 0h2m1 0h3m2 0h2m3 0h1m-33 1h7m2 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">후기 남기기</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">30초면 돼요. 다음에 오실 분들께 큰 도움이 돼요</p></div></div><p class="sub" style="margin-top:22px;text-align:center">카카오톡 채널 “에이아이위드폴” · class.aiwithpaul.co.kr</p>
-<div class="foot"><span>AI with Paul</span><span>28</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>36</span></div></section></div>
 </main>
 <button class="edge l" id="edge-l" aria-label="이전 슬라이드"></button>
 <button class="edge r" id="edge-r" aria-label="다음 슬라이드"></button>
